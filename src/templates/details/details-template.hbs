@@ -1,0 +1,10 @@
+{{#with data}}
+<h1 class="font-heading text-7xl mb-8">{{title}}</h1>
+<div>
+{{#if imagepath}}
+    <img src="{{imagepath}}" alt="" class="float-start me-8 mb-8 rounded-xl">
+{{/if}}
+    <div class="text-justify">{{{description}}}
+    </div>
+</div>
+{{/with}}

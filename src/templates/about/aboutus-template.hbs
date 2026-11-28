@@ -1,0 +1,8 @@
+{{#each data}}
+<div>
+    <a href="details.html?id={{id}}">
+        <img src="{{imagepath}}" alt="About Us" class="rounded-xl mb-8 me-8 block lg:float-start"></a>
+    <div class="text-justify">{{{summary}}}</div>
+    <a href="details.html?id={{id}}" class="read-more">Read more</a>
+</div>
+{{/each}}

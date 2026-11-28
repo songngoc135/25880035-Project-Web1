@@ -1,0 +1,9 @@
+{{#each data}}
+<div>
+    <a href="details.html?id={{id}}"><img src="{{thumbpath}}" alt="{{title}}" class="rounded-2xl w-full"></a>
+    <a href="details.html?id={{id}}">
+        <h2 class="text-3xl font-heading py-4 hover:highlight">{{title}}</h2>
+    </a>
+    <p>{{summary}}</p>
+</div>
+{{/each}}

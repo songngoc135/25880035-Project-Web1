@@ -1,0 +1,13 @@
+{
+  "name": "web1-project",
+  "version": "1.0.0",
+  "description": "Web1 Project - Lập trình Web 1",
+  "type": "module",
+  "scripts": {
+    "precompile": "node src/precompile-handlebars.js"
+  },
+  "devDependencies": {
+    "glob": "^11.0.0",
+    "handlebars": "4.7.8"
+  }
+}

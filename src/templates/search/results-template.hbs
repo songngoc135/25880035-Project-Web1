@@ -1,0 +1,13 @@
+{{#each data}}
+<div class="mt-4 clear-both">
+    <h2 class="text-3xl font-heading mb-4 mt-8 hover:highlight"><a href="details.html?id={{id}}">{{title}}</a></h2>
+{{#if thumbpath}}
+    <div class="float-start me-4 mb-4">
+        <a href="details.html?id={{id}}"><img src="{{thumbpath}}" alt="{{title}}" class="rounded-2xl w-full"></a>
+    </div>
+{{/if}}
+    <div class="p-4 text-justify">
+        {{{summary}}}
+    </div>
+</div>
+{{/each}}

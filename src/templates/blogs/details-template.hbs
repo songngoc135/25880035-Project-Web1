@@ -1,0 +1,10 @@
+{{#with data}}
+<h2 class="text-3xl font-heading">{{title}}</h2>
+<p class="pb-4">by {{#if author}} {{author.name}} {{else}} Anonymous {{/if}} in <a
+        href="blogs.html?category={{category.id}}" class="read-more">{{category.name}}</a> on
+    {{formatDate created_at}} <a href="#comments" class="read-more">Comments ({{comments.length}})</a></p>
+<img src="{{imagepath}}" alt="" class="block w-full mb-8 me-8 rounded-xl">
+<div class="text-justify">
+    {{{description}}}
+</div>
+{{/with}}

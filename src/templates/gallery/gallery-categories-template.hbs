@@ -1,0 +1,13 @@
+<li class="me-2" id="categoryAll">
+    <a href="gallery.html"
+        class="inline-block me-4 py-3 hover:highlight hover:bg-neutral-secondary-soft rounded-base active"
+        aria-current="page">Show
+        All</a>
+</li>
+{{#each data}}
+<li class="me-2" id="category{{id}}">
+    <a href="gallery.html?category={{id}}"
+        class="inline-block me-4 py-3 rounded-base hover:highlight hover:bg-neutral-secondary-soft">{{name}}
+    </a>
+</li>
+{{/each}}

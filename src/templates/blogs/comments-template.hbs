@@ -1,0 +1,11 @@
+{{#if data.length}}
+<div class="bg-heading text-white py-2 px-4 clear-both rounded-xl">Comments ({{data.length}})</div>
+{{/if}}
+{{#each data}}
+<div class="py-4">
+    <p><span class="me-8 font-semibold">{{#if author}}{{author.name}}{{else}}Anonymous{{/if}}</span><span
+            class="float-end">{{formatDate created_at}}</span></p>
+    <p class="text-justify py-4 clear-end">{{message}}</p>
+    <hr>
+</div>
+{{/each}}

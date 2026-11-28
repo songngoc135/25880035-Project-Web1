@@ -1,0 +1,14 @@
+{{#each data}}
+<div class="grid grid-cols-[2.5fr_7.5fr] gap-4">
+    <div>
+        <div class="bg-lime-400 text-white font-heading rounded-2xl text-center text-3xl p-4">
+            {{month}}<br>{{day}}.</div>
+
+    </div>
+    <div>
+        <h2 class="text-2xl font-heading hover:highlight"><a href="details.html?id={{id}}">{{title}}</a></h2>
+        <p>{{summary}}</p>
+        <a href="details.html?id={{id}}" class="read-more">Read more</a>
+    </div>
+</div>
+{{/each}}

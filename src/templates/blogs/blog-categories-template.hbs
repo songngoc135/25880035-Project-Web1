@@ -1,0 +1,10 @@
+<li class="flex items-center" id="categoryAll">
+    <img src="images/marker1.png" alt="" class="me-2">
+    <a href="blogs.html?keyword={{data.keyword}}">Show All</a>
+</li>
+{{#each data.categories}}
+<li class="flex items-center" id="category{{id}}">
+    <img src="images/marker1.png" alt="" class="me-2">
+    <a href="blogs.html?category={{id}}&keyword={{../data.keyword}}">{{name}}</a>
+</li>
+{{/each}}

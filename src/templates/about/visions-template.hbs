@@ -1,0 +1,13 @@
+{{#each data}}
+<div class="flex mt-4 gap-4">
+    <div class="basis-xs">
+        <a href="details.html?id={{id}}"><img src="{{thumbpath}}" alt="{{name}}" class="rounded-2xl w-full"></a>
+    </div>
+    <div class="grow">
+        <a href="details.html?id={{id}}">
+            <h2 class="text-3xl font-heading mb-4 hover:highlight">{{title}}</h2>
+        </a>
+        <p>{{summary}}</p>
+    </div>
+</div>
+{{/each}}
