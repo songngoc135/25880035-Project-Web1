@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One&display=swap" rel="stylesheet">
+    <!-- Tailwindcss & Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" id="theme" href="https://flowbite.com/docs/main.css?v=4.0.1">
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Web1 Project - About</title>
+</head>
+
+<body>
+    <!-- Header with Navbar -->
+    <header>
+        <nav class="bg-neutral-primary w-full z-20 top-0 start-0">
+            <div class="max-w-7xl flex flex-wrap items-center justify-between mx-auto p-4">
+                <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+                    <img src="images/logo.png" class="h-18" alt="Web1 Logo" />
+                </a>
+                <div class="flex items-center md:order-2">
+                    <button type="button" data-collapse-toggle="navbar-search" aria-controls="navbar-search"
+                        aria-expanded="false"
+                        class="flex items-center justify-center md:hidden text-body hover:text-heading bg-transparent box-border border border-transparent hover:bg-neutral-secondary-medium focus:ring-2 focus:ring-neutral-tertiary font-medium leading-5 rounded-base text-sm w-10 h-10 focus:outline-none">
+                        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                            height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-width="2"
+                                d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+                        </svg>
+                        <span class="sr-only">Search</span>
+                    </button>
+
+                    <div class="relative hidden md:block">
+                        <div class="absolute inset-y-0 end-2 flex items-center ps-3 pointer-events-none">
+                            <svg class="w-4 h-4 text-body  !text-green-500" aria-hidden="true"
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"
+                                viewBox="0 0 24 24">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-width="2"
+                                    d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+                            </svg>
+                        </div>
+                        <form action="search.html">
+                            <label for="keyword" class="sr-only">Keyword</label>
+                            <input type="text" id="keyword" name="keyword"
+                                class="block w-full ps-4 pe-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-full focus:ring-brand focus:border-brand px-2.5 shadow-xs placeholder:text-body"
+                                placeholder="Search">
+                        </form>
+                    </div>
+                    <button data-collapse-toggle="navbar-search" type="button"
+                        class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
+                        aria-controls="navbar-search" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                            height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-width="2"
+                                d="M5 7h14M5 12h14M5 17h14" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-search">
+                    <div class="relative mt-3 md:hidden">
+                        <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+                            <svg class="w-4 h-4 text-body !text-green-500" aria-hidden="true"
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"
+                                viewBox="0 0 24 24">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-width="2"
+                                    d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+                            </svg>
+                        </div>
+                        <form action="search.html">
+                            <label for="keyword-hidden" class="sr-only">Keyword</label>
+                            <input type="text" id="keyword-hidden" name="keyword"
+                                class="block w-full ps-9 pe-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-full focus:ring-brand focus:border-brand px-2.5 shadow-xs placeholder:text-body"
+                                placeholder="Search">
+                        </form>
+                    </div>
+                    <ul
+                        class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+                        <li>
+                            <a href="index.html"
+                                class="block py-2 px-3 text-heading ounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent hover:text-cyan-600!">Home</a>
+                        </li>
+                        <li>
+                            <a href="about.html"
+                                class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent hover:text-cyan-600!">About</a>
+                        </li>
+                        <li>
+                            <a href="gallery.html"
+                                class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent hover:text-cyan-600!">Gallery</a>
+                        </li>
+                        <li>
+                            <a href="blogs.html"
+                                class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent hover:text-cyan-600!">Blogs</a>
+                        </li>
+                        <li>
+                            <a href="contact.html"
+                                class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent hover:text-cyan-600!">Contact</a>
+                        </li>
+                        <li>
+                            <a href="register.html"
+                                class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent hover:text-cyan-600! isLogout">Register</a>
+                            <a href="#" data-modal-target="authentication-modal"
+                                data-modal-toggle="authentication-modal"
+                                class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent hover:text-cyan-600! isLogin">Profile</a>
+                        </li>
+                        <li>
+                            <a href="login.html"
+                                class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent hover:text-cyan-600! isLogout">Login</a>
+                            <a href="#"
+                                class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent hover:text-cyan-600! isLogin logout-btn">Logout</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Carousel -->
+    <section class="bg-[url('images/bg-banner.gif')] bg-repeat h-2">
+    </section>
+
+    <!-- About -->
+    <section class="w-full px-8">
+        <div class="flex flex-col md:grid md:grid-cols-[6.5fr_3.5fr] gap-8 max-w-7xl mx-auto py-8">
+            <div>
+                <h1 class="font-heading text-7xl">About Us</h1>
+                <div class="py-8" id="aboutus">
+                    <img src="./images/system/preloader.gif" alt="">
+                </div>
+            </div>
+            <div>
+                <h1 class="font-heading text-7xl mb-8">Our Vision</h1>
+                <div id="visions">
+                    <img src="./images/system/preloader.gif" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="w-full bg-pink-300 p-8">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-7xl font-heading text-white mb-8">Testimonials</h1>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="testimonials">
+                <img src="./images/system/preloader.gif" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Teams -->
+    <section class="max-w-7xl mx-auto p-8">
+        <h1 class="text-7xl font-heading mb-8">Our Team</h1>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8" id="team">
+            <img src="./images/system/preloader.gif" alt="">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="w-full bg-[url('images/bg-footer.gif')] bg-gray-600 bg-repeat text-white text-center py-4">
+        <nav class="w-full z-20 top-0 start-0">
+            <div class="max-w-7xl flex items-center justify-center mx-auto p-4">
+                <div class="items-center justify-center w-full">
+                    <ul
+                        class="font-medium flex flex-col items-center justify-center  p-4 md:p-0 mt-4 md:flex-row md:space-x-8 ">
+                        <li>
+                            <a href="index.html"
+                                class="block py-2 px-3 text-white rounded  hover:text-pink-300!">Home</a>
+                        </li>
+                        <li>
+                            <a href="about.html"
+                                class="block py-2 px-3 text-white rounded  hover:text-pink-300!">About</a>
+                        </li>
+                        <li>
+                            <a href="gallery.html"
+                                class="block py-2 px-3 text-white rounded  hover:text-pink-300!">Gallery</a>
+                        </li>
+                        <li>
+                            <a href="blogs.html"
+                                class="block py-2 px-3 text-white rounded  hover:text-pink-300!">Blogs</a>
+                        </li>
+                        <li>
+                            <a href="contact.html"
+                                class="block py-2 px-3 text-white rounded hover:text-pink-300!">Contact</a>
+                        </li>
+                        <li>
+                            <a href="register.html"
+                                class="block py-2 px-3 text-white rounded  hover:text-pink-300! isLogout">Register</a>
+                            <a href="#" data-modal-target="authentication-modal"
+                                data-modal-toggle="authentication-modal"
+                                class="block py-2 px-3 text-white rounded  hover:text-pink-300! isLogin">Profile</a>
+                        </li>
+                        <li>
+                            <a href="login.html"
+                                class="block py-2 px-3 text-white rounded  hover:text-pink-300! isLogout">Login</a>
+                            <a href="#"
+                                class="block py-2 px-3 text-white rounded  hover:text-pink-300! isLogin logout-btn">Logout</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="text-center">Copyright &copy; 2026 by 25880035 - Huỳnh Nguyễn Ngọc Minh</div>
+    </footer>
+
+    <!-- Main modal -->
+    <div id="authentication-modal" tabindex="-1" aria-hidden="true"
+        class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full">
+        <div class="relative p-4 w-full max-w-md max-h-full">
+            <!-- Modal content -->
+            <div class="relative bg-neutral-primary-soft border border-default rounded-base shadow-sm p-4 md:p-6">
+                <!-- Modal header -->
+                <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                    <h3 class="text-lg font-medium text-heading">
+                        Update Your Profile
+                    </h3>
+                    <button type="button" id="close-btn"
+                        class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center"
+                        data-modal-hide="authentication-modal">
+                        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                            height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18 17.94 6M18 18 6.06 6" />
+                        </svg>
+                        <span class="sr-only">Close modal</span>
+                    </button>
+                </div>
+                <!-- Modal body -->
+                <form action="#" class="pt-4 md:pt-6" id="profile-form">
+                    <div class="mb-4">
+                        <label for="user-email" class="block mb-2.5 text-sm font-medium text-heading">Your email</label>
+                        <input type="email" id="user-email" readonly
+                            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
+                            placeholder="example@company.com" required />
+                    </div>
+                    <div>
+                        <label for="user-name" class="block mb-2.5 text-sm font-medium text-heading">Your
+                            name</label>
+                        <input type="text" id="user-name"
+                            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
+                            placeholder="Enter your name" required />
+                    </div>
+                    <input type="hidden" id="user-id">
+                    <div class="flex gap-4">
+                        <button type="submit"
+                            class="text-white bg-cyan-600! mt-4 box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none w-full mb-3">Update
+                        </button>
+
+                        <button data-modal-hide="authentication-modal" type="button"
+                            class="text-body bg-neutral-secondary-medium box-border border border-default-medium hover:bg-neutral-tertiary-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none w-full mb-3 mt-4">Cancel</button>
+                    </div>
+                    <div class="mb-4 text-center text-red-500" id="user-message">
+
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Flowbite -->
+    <script src="https://flowbite.com/docs/flowbite.min.js"></script>
+    <!-- Handlebars -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.min.js"
+        integrity="sha512-E1dSFxg+wsfJ4HKjutk/WaCzK7S2wv1POn1RRPGh8ZK+ag9l244Vqxji3r6wgz9YBf6+vhQEYJZpSjqWFPg9gg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./js/templates/about/templates.js"></script>
+    <!-- Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <!-- Main script -->
+    <script src="./js/25880035.js"></script>
+    <script src="./js/api/database.js"></script>
+    <script src="./js/pages/about-page.js"></script>
+</body>
+
+</html>
